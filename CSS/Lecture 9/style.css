@@ -1,0 +1,29 @@
+h1{
+    color:red;
+    background-color: lightgreen;
+
+}
+.container{
+    border: 1px solid black;
+    width: 1000px;
+    height: 3200px;
+    background-image:url("https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_960_720.jpg");
+    
+    background-size: cover;/*cover;*/ /*contain;*/
+
+
+}
+p{
+    /*normal*/
+    color:white;
+    /*background: linear-gradient(red,yellow);*/
+
+
+    /*color:hsl(hue, saturation, lightness);*/
+
+
+
+}
+body{
+    background: linear-gradient(red ,yellow);
+}

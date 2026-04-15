@@ -1,0 +1,17 @@
+.wrapped
+{
+    width: 400px;
+    border: 1px solid black;
+    height: 100px;
+    padding: 10px;
+    background-color: lightpink;
+}
+.child{
+
+    width: 200px;
+    height: 50px;
+    background-color: lightblue;
+    padding:10px;
+    text-align: center;
+    
+}
